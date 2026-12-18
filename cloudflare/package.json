@@ -1,0 +1,24 @@
+{
+  "name": "cloudflare-remote-mcp-starter",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "dev": "cf dev",
+    "check": "cf deploy --dry-run",
+    "deploy": "cf deploy"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "jose": "6.2.18"
+  },
+  "devDependencies": {
+    "cf": "1.0.0-rc.6",
+    "@cloudflare/vite-plugin": "2.0.0-rc.0",
+    "vite": "^7.0.0"
+  }
+}
